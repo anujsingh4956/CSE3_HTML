@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopEasy</title>
+
+    <style>
+        body {
+            background-color: #f4f6fa;
+            font-family: Arial, sans-serif;
+        }
+
+        .header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 8px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .product {
+            width: 170px;
+            background-color: white;
+            margin: 10px auto;
+            padding: 5px;
+            border: 1px solid #ddd;
+        }
+
+        .shirt {
+            width: 160px;
+            height: 120px;
+            background-color: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .shirt svg {
+            width: 110px;
+            height: 120px;
+        }
+
+        .title {
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .description {
+            font-size: 9px;
+            color: gray;
+        }
+
+        .price {
+            font-size: 11px;
+            color: green;
+            font-weight: bold;
+        }
+
+        button {
+            width: 100%;
+            background-color: #0066cc;
+            color: white;
+            padding: 5px;
+            border: none;
+            font-size: 9px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="header">
+    ShopEasy
+</div>
+
+<div class="product">
+
+    <div class="shirt">
+        <svg viewBox="0 0 120 130">
+            <path d="M35 5 L15 15 L0 45 L20 60
+            L30 45 L30 130 L90 130 L90 45
+            L100 60 L120 45 L105 15 L85 5
+            L70 15 L50 15 Z"
+            fill="#087447"/>
+        </svg>
+    </div>
+
+    <div class="title">
+        Classic Cotton T-Shirt
+    </div>
+
+    <div class="description">
+        Soft, breathable cotton. Regular fit.
+        Available in multiple colors.
+    </div>
+
+    <div class="price">
+        ₹799 <del style="color:gray;">₹1,199</del>
+    </div>
+
+    <button>Add to Cart</button>
+
+</div>
+
+</body>
+</html>
